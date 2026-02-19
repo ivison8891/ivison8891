@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Olá, eu sou Ivison!
 
-<!--
-**ivison8891/ivison8891** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Analista e Desenvolvedor de Sistemas  
+💡 Especialista em Automação e Análise de Dados  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
+- Python
+- C++
+- Power BI
+- Automação de Processos
+- My_SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projetos em destaque
+🔹 Sistema de Automação com Python  
+🔹 Análise de Dados com Power BI  
+🔹 Projeto de Monitoramento com OpenCV  
+
+## 📫 Contato
+- LinkedIn: www.linkedin.com/in/josé-ivison-019190319
+- Email: ivisondetroit03@gmail.com
